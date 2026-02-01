@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: Multi Currency Portfolio
+
+logging:
+  level:
+    root: INFO
+    com.kane: DEBUG
